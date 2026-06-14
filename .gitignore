@@ -1,0 +1,30 @@
+# Build and validation output
+build/
+out/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Allegro runtime files
+*.jrl
+*.jrl,*
+*.log
+*.lck
+*.tag
+signoise.run
+devices.dml
+
+# Generated KiCad exports
+*_kicad/
+*-backups/
+*.kicad_prl
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

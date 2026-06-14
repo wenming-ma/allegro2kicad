@@ -1,0 +1,3 @@
+set noconfirm
+skill load "tests/skill/run_sample_export.il"
+quit
