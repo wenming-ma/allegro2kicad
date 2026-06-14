@@ -1,9 +1,13 @@
 param(
     [string]$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path,
-    [string]$PcbEnv = 'C:\Users\wenming\pcbenv'
+    [string]$PcbEnv = ''
 )
 
 $ErrorActionPreference = 'Stop'
+
+if (-not $PcbEnv) {
+    $PcbEnv = Join-Path $env:USERPROFILE 'pcbenv'
+}
 
 $source = Join-Path $RepoRoot 'skill'
 $target = Join-Path $PcbEnv 'allegro2kicad'
